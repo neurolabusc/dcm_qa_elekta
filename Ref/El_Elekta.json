@@ -1,0 +1,23 @@
+{
+	"Modality": "RTDOSE",
+	"Manufacturer": "Elekta",
+	"ManufacturersModelName": "GammaPlan",
+	"InstitutionalDepartmentName": "None",
+	"SoftwareVersions": "10.2.1",
+	"StudyDescription": "Avanto RoutineImage Guidance",
+	"ImageType": ["DERIVED", "SECONDARY", "DOSE"],
+	"RawImage": false,
+	"DeidentificationMethod": ["Per DICOM PS 3.15 AnnexE. Details in 0012,0064"],
+	"SeriesNumber": 2026643179,
+	"Units": "GY",
+	"SpacingBetweenSlices": 1,
+	"ImageOrientationPatientDICOM": [
+		1,
+		-2.05103e-10,
+		0,
+		2.05103e-10,
+		1,
+		3.25261e-19	],
+	"ConversionSoftware": "dcm2niix",
+	"ConversionSoftwareVersion": "v1.0.20261202"
+}
